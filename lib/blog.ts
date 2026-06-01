@@ -28,6 +28,273 @@ export type Post = {
 
 export const posts: Post[] = [
   {
+    slug: "digital-marketing-complete-beginners-guide",
+    title: "Digital Marketing: A Complete Beginner's Guide",
+    description:
+      "Learn what digital marketing is, how it works, its key types, benefits, and strategies businesses use to grow online and reach more customers.",
+    excerpt:
+      "From a single shop in Quezon City to a brand selling across Southeast Asia, the same online channels decide who gets found. Here is how digital marketing actually works, the main types, and where a beginner should start.",
+    date: "2026-05-28",
+    readMinutes: 9,
+    category: "Fundamentals",
+    primaryKeyword: "digital marketing",
+    secondaryKeywords: [
+      "types of digital marketing",
+      "digital marketing benefits",
+      "how digital marketing works",
+      "digital marketing for beginners",
+    ],
+    cover: { variant: "panels", palette: "magenta" },
+    content: [
+      {
+        type: "p",
+        body:
+          "Digital marketing has changed how businesses find and keep customers. From a single-location shop in Quezon City to a brand selling across Southeast Asia, the same online channels now decide who gets discovered: search engines, social media, email, and your own website.",
+      },
+      {
+        type: "p",
+        body:
+          "Most buying decisions start online. People research on their phones, compare options on social media, and read reviews before they ever contact a business. That behavior is exactly why digital marketing has become a core growth function rather than a nice-to-have. This guide covers what it is, how it works, the main types, the benefits, and how to get started.",
+      },
+      { type: "h2", text: "What Is Digital Marketing?", id: "what-is" },
+      {
+        type: "p",
+        body:
+          "Digital marketing is the practice of promoting products, services, or brands through digital channels and technologies. Those channels include websites, search engines, social media platforms, email, mobile apps, and online advertising.",
+      },
+      {
+        type: "p",
+        body:
+          "The difference from traditional marketing comes down to measurement and control. You can speak directly to a defined audience, watch campaign performance as it happens, and adjust based on real data. That makes the work more measurable, more flexible, and usually more cost effective for businesses of any size.",
+      },
+      { type: "h2", text: "Why Digital Marketing Matters", id: "why" },
+      {
+        type: "p",
+        body:
+          "Done well, digital marketing helps a business do several things at once:",
+      },
+      {
+        type: "ul",
+        items: [
+          "Reach customers locally and globally",
+          "Generate qualified leads",
+          "Build brand awareness",
+          "Drive traffic to a website",
+          "Improve customer engagement",
+          "Measure performance accurately",
+          "Grow sales and revenue",
+        ],
+      },
+      {
+        type: "p",
+        body:
+          "As more buyers research online before they spend, the businesses that show up and earn trust hold a real advantage over competitors that rely on offline channels alone.",
+      },
+      { type: "h2", text: "How Digital Marketing Works", id: "how" },
+      {
+        type: "p",
+        body:
+          "Digital marketing connects a business with potential customers across online channels. Companies publish content, run ad campaigns, optimize their websites for search, and engage audiences on social platforms. Each step feeds the next.",
+      },
+      { type: "p", body: "A typical cycle looks like this:" },
+      {
+        type: "ol",
+        items: [
+          "Identify a target audience",
+          "Create valuable content",
+          "Choose the right channels",
+          "Drive traffic to a website or landing page",
+          "Convert visitors into leads or customers",
+          "Analyze performance data",
+          "Improve campaigns based on results",
+        ],
+      },
+      {
+        type: "p",
+        body:
+          "Because every action is tracked, marketers can keep refining the work toward better results and a stronger return on investment.",
+      },
+      { type: "h2", text: "Types of Digital Marketing", id: "types" },
+      { type: "h3", text: "Search Engine Optimization (SEO)" },
+      {
+        type: "p",
+        body:
+          "SEO improves how visible a website is in search results. The goal is to earn organic traffic by strengthening content, technical performance, and authority. The payoff: higher rankings, more traffic, a better user experience, and results that compound over time.",
+      },
+      { type: "h3", text: "Content Marketing" },
+      {
+        type: "p",
+        body:
+          "Content marketing means creating useful, relevant material that attracts and holds a target audience. Common formats include blog posts, guides, videos, infographics, and case studies. Strong content supports every other channel by building trust and authority.",
+      },
+      { type: "h3", text: "Social Media Marketing" },
+      {
+        type: "p",
+        body:
+          "Social media marketing uses platforms like Facebook, Instagram, LinkedIn, TikTok, and X to promote products and talk with audiences. Typical goals are brand awareness, engagement, website traffic, and lead generation.",
+      },
+      { type: "h3", text: "Email Marketing" },
+      {
+        type: "p",
+        body:
+          "Email marketing keeps a direct line to subscribers and customers through newsletters, promotions, product updates, and onboarding sequences. It remains one of the highest-ROI channels available because you own the audience instead of renting it from a platform.",
+      },
+      { type: "h3", text: "Pay Per Click Advertising (PPC)" },
+      {
+        type: "p",
+        body:
+          "PPC lets a business place ads on search engines and websites and pay only when someone clicks. Popular platforms include Google Ads, Microsoft Advertising, and the social media ad networks.",
+      },
+      { type: "h3", text: "Affiliate Marketing" },
+      {
+        type: "p",
+        body:
+          "Affiliate marketing partners a business with people or organizations that promote its products for a commission on each sale or lead. It expands reach while keeping marketing costs tied directly to results.",
+      },
+      { type: "h2", text: "Benefits of Digital Marketing", id: "benefits" },
+      {
+        type: "p",
+        body:
+          "A few advantages stand out against traditional methods.",
+      },
+      { type: "h3", text: "Better audience targeting" },
+      {
+        type: "p",
+        body:
+          "You can reach users by demographics, interests, location, behavior, and buying habits, so budget goes toward the people most likely to convert.",
+      },
+      { type: "h3", text: "Real-time performance tracking" },
+      {
+        type: "p",
+        body:
+          "Analytics tools show what is working while a campaign is live, which means you can fix or scale it the same day rather than after it ends.",
+      },
+      { type: "h3", text: "Cost effectiveness" },
+      {
+        type: "p",
+        body:
+          "Many tactics cost far less than television, radio, or print, which lets smaller teams compete with much larger budgets.",
+      },
+      { type: "h3", text: "Stronger engagement" },
+      {
+        type: "p",
+        body:
+          "Comments, messages, reviews, and email give customers a direct way to interact, and give you a steady stream of feedback to act on.",
+      },
+      { type: "h3", text: "Scalability" },
+      {
+        type: "p",
+        body:
+          "Campaigns grow with the business, so the same playbook can serve a startup and a national brand.",
+      },
+      {
+        type: "h2",
+        text: "Digital Marketing vs Traditional Marketing",
+        id: "vs",
+      },
+      {
+        type: "p",
+        body:
+          "The two approaches differ most in reach, tracking, and speed:",
+      },
+      {
+        type: "ul",
+        items: [
+          "Channels: digital uses online channels; traditional uses offline ones.",
+          "Analytics: digital offers real-time tracking; traditional offers limited measurement.",
+          "Targeting: digital allows precise targeting; traditional reaches a broad audience.",
+          "Budget: digital scales with flexible budgets; traditional carries higher fixed costs.",
+          "Optimization: digital adjusts quickly; traditional changes slowly.",
+        ],
+      },
+      {
+        type: "p",
+        body:
+          "Traditional marketing still has its place, especially for local awareness, yet digital gives you flexibility, measurable results, and broader reach in an online-first market.",
+      },
+      { type: "h2", text: "Digital Marketing Trends", id: "trends" },
+      {
+        type: "p",
+        body:
+          "The field keeps shifting. A few movements shaping current strategy:",
+      },
+      {
+        type: "ul",
+        items: [
+          "AI-assisted marketing and automation",
+          "Personalized customer experiences",
+          "Voice search optimization",
+          "Continued growth of video",
+          "First-party data strategies",
+          "Interactive content",
+        ],
+      },
+      {
+        type: "p",
+        body:
+          "Teams that keep pace with these shifts tend to attract and keep customers more efficiently than those that do not.",
+      },
+      { type: "h2", text: "How to Get Started", id: "get-started" },
+      {
+        type: "p",
+        body:
+          "New to digital marketing? A simple sequence keeps the work focused:",
+      },
+      {
+        type: "ol",
+        items: [
+          "Define clear goals",
+          "Understand your target audience",
+          "Build a professional website",
+          "Create valuable content",
+          "Optimize for search engines",
+          "Establish a social media presence",
+          "Start email marketing",
+          "Track and analyze your metrics",
+        ],
+      },
+      {
+        type: "callout",
+        body:
+          "Start with a strategy, not a channel. Picking tactics before you know your audience and goals is the fastest way to waste budget.",
+      },
+      { type: "h2", text: "Key Takeaways", id: "takeaways" },
+      {
+        type: "p",
+        body:
+          "Digital marketing promotes products, services, and brands through online channels: search engines, websites, social media, email, and paid ads. It lets a business reach the right audience, measure performance in real time, and improve results continuously.",
+      },
+      {
+        type: "p",
+        body:
+          "As buyer behavior keeps moving online, the businesses that invest here build stronger relationships, earn visibility, and grow over the long run. For a beginner, an entrepreneur, or a working marketer, a solid grasp of these fundamentals is the foundation everything else builds on.",
+      },
+    ],
+    faqs: [
+      {
+        q: "What is digital marketing in simple words?",
+        a: "Digital marketing is the promotion of products or services using online channels such as websites, search engines, social media, and email.",
+      },
+      {
+        q: "What are the main types of digital marketing?",
+        a: "The main types are SEO, content marketing, social media marketing, email marketing, PPC advertising, and affiliate marketing.",
+      },
+      {
+        q: "Why is digital marketing important for businesses?",
+        a: "It helps businesses reach more customers, generate leads, increase sales, and measure campaign performance accurately.",
+      },
+      {
+        q: "Is digital marketing suitable for small businesses?",
+        a: "Yes. It is highly effective for small businesses because it offers affordable ways to reach targeted audiences and compete with larger companies.",
+      },
+      {
+        q: "What skills are needed for digital marketing?",
+        a: "Useful skills include SEO, content creation, analytics, social media management, email marketing, and advertising strategy.",
+      },
+    ],
+    related: ["seo-audit-checklist-manila-brands", "how-long-does-seo-take"],
+  },
+  {
     slug: "seo-audit-checklist-manila-brands",
     title:
       "SEO Audit Checklist for Manila Brands: 12 Things to Check First",

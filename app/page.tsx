@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import Hero from "@/components/Hero";
+import { Hero as AnimatedHero } from "@/components/ui/animated-hero";
 import CTABand from "@/components/CTABand";
 import GradientCover from "@/components/GradientCover";
 import { seo } from "@/lib/seo";
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
 export default function HomePage() {
   return (
     <>
-      <Hero />
+      <AnimatedHero />
 
       {/* What we do */}
       <section className="mx-auto max-w-7xl px-6 py-24 md:py-32">

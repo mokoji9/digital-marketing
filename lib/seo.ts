@@ -1,6 +1,6 @@
 export const SITE = {
-  name: "Digital Marketing",
-  shortName: "Digital Marketing",
+  name: "ML Digital Marketing",
+  shortName: "ML Digital Marketing",
   domain: "https://example.com", // ← replace before launch
   description:
     "SEO specialist in Manila helping ambitious brands win compounding organic growth.",
@@ -41,7 +41,7 @@ export type PageSeo = {
 export const seo = {
   home: {
     slug: "/",
-    title: "SEO Specialist in Manila | Digital Marketing",
+    title: "SEO Specialist in Manila | ML Digital Marketing",
     description:
       "Technical SEO and content strategy for brands in Manila. Clear reporting, measured wins, rankings that hold.",
     h1: "SEO that compounds.",
@@ -66,7 +66,7 @@ export const seo = {
   },
   services: {
     slug: "/services",
-    title: "SEO Services in Manila — Technical, On-Page, Content | Digital Marketing",
+    title: "SEO Services in Manila — Technical, On-Page, Content | ML Digital Marketing",
     description:
       "Technical audits, on-page optimization, content strategy, and link building. Built for measurable organic growth in Manila.",
     h1: "Services, end to end.",
@@ -109,7 +109,7 @@ export const seo = {
   },
   pricing: {
     slug: "/pricing",
-    title: "SEO Pricing in Manila — Transparent Monthly Plans | Digital Marketing",
+    title: "SEO Pricing in Manila — Transparent Monthly Plans | ML Digital Marketing",
     description:
       "Three monthly SEO retainers built around your stage of growth. Transparent pricing, fixed deliverables, no surprise fees.",
     h1: "Plans that match your stage.",
@@ -146,7 +146,7 @@ export const seo = {
   },
   caseStudies: {
     slug: "/case-studies",
-    title: "Case Studies — Manila SEO Results | Digital Marketing",
+    title: "Case Studies — Manila SEO Results | ML Digital Marketing",
     description:
       "Selected results from local Manila brands and regional clients. Compounding traffic, ranking, and pipeline outcomes.",
     h1: "Results, in the open.",
@@ -163,7 +163,7 @@ export const seo = {
   },
   blog: {
     slug: "/blog",
-    title: "Blog — SEO Insights for Manila Brands | Digital Marketing",
+    title: "Blog — SEO Insights for Manila Brands | ML Digital Marketing",
     description:
       "Practical SEO writing for Manila brands and regional teams — audits, timelines, local search, and content strategy without the fluff.",
     h1: "Notes on search.",
@@ -180,7 +180,7 @@ export const seo = {
   },
   about: {
     slug: "/about",
-    title: "About — SEO Specialists in Manila | Digital Marketing",
+    title: "About — SEO Specialists in Manila | ML Digital Marketing",
     description:
       "A small team of SEO specialists in Manila focused on long-term organic growth for brands that take search seriously.",
     h1: "Built for compounding work.",
@@ -196,7 +196,7 @@ export const seo = {
   },
   contact: {
     slug: "/contact",
-    title: "Contact — Book a Free SEO Audit in Manila | Digital Marketing",
+    title: "Contact — Book a Free SEO Audit in Manila | ML Digital Marketing",
     description:
       "Tell us about your site and goals. We'll send a free audit summary within 3 business days.",
     h1: "Tell us about your site.",

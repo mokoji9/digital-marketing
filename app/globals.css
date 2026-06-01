@@ -2,6 +2,24 @@
 @tailwind components;
 @tailwind utilities;
 
+:root {
+  --background: 230 33% 3%;
+  --foreground: 228 30% 92%;
+  --primary: 258 90% 66%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 222 27% 12%;
+  --secondary-foreground: 228 30% 92%;
+  --muted-foreground: 230 12% 53%;
+  --accent: 222 27% 14%;
+  --accent-foreground: 228 30% 92%;
+  --destructive: 0 72% 51%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 0 0% 100% / 0.08;
+  --input: 0 0% 100% / 0.12;
+  --ring: 258 90% 66%;
+  --radius: 16px;
+}
+
 @layer base {
   html, body {
     background-color: #05060A;
